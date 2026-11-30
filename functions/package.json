@@ -15,12 +15,12 @@
     "logs": "firebase functions:log"
   },
   "dependencies": {
-    "firebase-admin": "^14.5.0",
+    "firebase-admin": "^14.5.1",
     "firebase-functions": "^7.4.0"
   },
   "devDependencies": {
-    "@types/node": "^22.0.0",
-    "firebase-tools": "15.32.1",
+    "@types/node": "^22.20.7",
+    "firebase-tools": "15.37.0",
     "typescript": "^5.9.0"
   }
 }
